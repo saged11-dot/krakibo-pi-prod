@@ -160,7 +160,43 @@
   .toast.show{display:block}
   .imgprev{width:100%;max-height:180px;object-fit:cover;border-radius:12px;display:none;margin-top:8px}
 </style>
-</head>
+<style id="pi-skin">/* PREVIEW ONLY skin: Robabikia / Zezenia visual language */
+body{font-family:Tahoma,"Segoe UI",Arial,sans-serif;background:#f6f4f1}
+header.top{position:relative;background:linear-gradient(135deg,#f97316,#c2410c);border:0;border-radius:0 0 22px 22px;color:#fff;padding:8px 0 14px;box-shadow:0 4px 14px #c2410c33}
+.topbar{padding:6px 0 8px}
+.brand{color:#fff}
+.brand .logo{width:46px;height:46px;background:#fff;border-radius:12px;padding:3px;box-shadow:0 2px 8px #0004}
+.brand h1{color:#fff;font-size:1.22rem}
+.brand small{color:#fff;opacity:.88;font-size:.72rem}
+.langsel{background:#ffffff2e;color:#fff;border:0;border-radius:14px;min-width:96px;font-weight:600}
+.langsel option{color:#2b1a0e}
+#userArea .btn,#userArea .btn.primary{background:#fff;color:#c2410c;border:0;border-radius:20px;padding:.4rem 1rem;font-weight:800}
+.userchip{background:#fff;color:#c2410c}
+.searchrow{padding:2px 0 0}
+.searchrow input{border:0;border-radius:14px;background:#fff;height:46px;padding-inline-start:2.6rem;box-shadow:0 1px 6px #2b1a0e22;color:#2b1a0e}
+.searchrow .sicon{color:#a08b78}
+main.wrap{padding-bottom:90px}
+.filters{padding:12px 0 2px}
+.filters select{border:1px solid #e7e0d8;border-radius:11px;background:#fff;font-weight:600}
+.switchlbl{border:1px solid #e7e0d8;border-radius:22px;font-weight:600;font-size:.9rem;padding:.35rem .85rem;background:#fff}
+.catbar{padding:12px 0 8px}
+.chip{border:1px solid #e7e0d8;border-radius:22px;font-weight:600;background:#fff}
+.chip.on{background:#f97316;border-color:#f97316;color:#fff}
+.sellbtn{background:#f97316;border-radius:22px;padding:.5rem 1.1rem;font-weight:800;font-size:.95rem;box-shadow:0 1px 6px #c2410c33}
+.cats{gap:10px}
+.cat{border:0;border-radius:16px;box-shadow:0 1px 6px #2b1a0e18;font-weight:600;padding:14px 6px 12px}
+.cat.on{background:#fff7ed;box-shadow:0 0 0 2px #f97316}
+.adcard{border:0;border-radius:16px;box-shadow:0 1px 6px #2b1a0e18}
+.adcard .body{padding:10px 11px 12px}
+.adcard h3{font-size:.95rem;font-weight:700;line-height:1.35}
+.price{color:#c2410c;font-weight:800;font-size:1.1rem}
+.meta{font-size:.78rem;font-weight:400}
+.badge{border-radius:9px;font-size:.7rem}
+.btn{border-radius:12px;border:1px solid #e7e0d8}
+.btn.primary{border-color:#f97316}
+.feestrip{border-radius:16px;border:0;background:#fff;box-shadow:0 1px 6px #2b1a0e18;color:#8a5a2b}
+.countline{color:#7b6553;font-weight:600}
+.topbar{padding-inline:16px!important}header.top .wrap{padding-inline:16px}</style></head>
 <body>
 
 <header class="top">
@@ -193,15 +229,16 @@
       <span id="userArea"></span>
     </div>
   </div>
-</header>
-
-<main class="wrap">
-  <div class="searchrow">
+<div class="wrap"><div class="searchrow">
     <div class="searchbox">
       <svg class="sicon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
       <input id="q" type="search" data-i18n-ph="searchPh" placeholder="دور على أي حاجة… دراجة، كنبة، سنارة" />
     </div>
-  </div>
+  </div></div>
+</header>
+
+<main class="wrap">
+  
 
   <div class="filters">
     <select id="fCountry" aria-label="Country"></select>
@@ -711,4 +748,4 @@ applyLang();
 refreshPiStatus();
 </script>
 </body>
-  </html>
+</html>
